@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "ห้องอ่าน สธ.105 · สอบ 2",
+  "short_name": "สธ.105",
+  "description": "เกร็งข้อสอบและแบบทดสอบหลังอ่าน เตรียมสอบครั้งที่ 2",
+  "lang": "th",
+  "start_url": "./index.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ec",
+  "theme_color": "#172c32",
+  "icons": [
+    {
+      "src": "assets/pwa/icon-192-a6ec9336818910d141cbb85b.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/pwa/icon-512-0384bb5c1319ab572e22a69f.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "prefer_related_applications": false
+}

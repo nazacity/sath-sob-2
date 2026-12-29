@@ -1,0 +1,8 @@
+.DS_Store
+.netlify/
+hub-build-report.json
+*.log
+firebase-debug.log*
+.env
+.env.*
+สอบ*-cloud-ready.zip
